@@ -1,0 +1,29 @@
+{
+  "extension_name": {
+    "message": "QuickThoughts Sync"
+  },
+  "extension_description": {
+    "message": "Save thoughts locally and sync with Google Tasks."
+  },
+  "add_local_btn": {
+    "message": "Add locally"
+  },
+  "sync_btn": {
+    "message": "Sync"
+  },
+  "delete_btn": {
+    "message": "Delete"
+  },
+  "local_tasks_header": {
+    "message": "Local Tasks"
+  },
+  "remote_tasks_header": {
+    "message": "Google Tasks"
+  },
+  "refresh_btn": {
+    "message": "Refresh from Google"
+  },
+  "input_placeholder": {
+    "message": "Type your thought..."
+  }
+}

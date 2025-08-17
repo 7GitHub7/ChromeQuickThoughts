@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>QuickThoughts</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 data-i18n="extension_name"></h1>
+
+    <input
+      id="thoughtInput"
+      type="text"
+      data-i18n-placeholder="input_placeholder"
+      placeholder=""
+    />
+
+    <button id="addLocalBtn" data-i18n="add_local_btn"></button>
+
+    <h2 data-i18n="local_tasks_header"></h2>
+    <ul id="localTasks"></ul>
+
+    <h2 data-i18n="remote_tasks_header"></h2>
+    <button id="loadRemoteBtn" data-i18n="refresh_btn"></button>
+    <ul id="remoteTasks"></ul>
+
+    <div id="status"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
